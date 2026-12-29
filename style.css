@@ -16,3 +16,4 @@ a{color:#1f4dcc}
 .box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-top:20px}
 nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-weight:600}
 footer{border-top:1px solid var(--line);padding:18px 20px;color:var(--mute);font-size:14px}
+.get{display:inline-block;background:var(--navy);color:#fff;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:12px}
